@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "changed_footprints": [
+    "LOGO1",
+    "LOGO2"
+  ],
+  "suffix_lines": [
+    "AGA",
+    "ECS"
+  ],
+  "letter_height_mm": 2.5,
+  "all_non_logo_board_elements_unchanged": true,
+  "BOM_CPL_schematic_unchanged": true
+}

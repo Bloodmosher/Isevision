@@ -1,0 +1,17 @@
+{
+  "unchanged_geometry": [
+    "footprint",
+    "segment",
+    "via"
+  ],
+  "old_relief_width_mm": 4.8,
+  "new_relief_width_mm": 2.5,
+  "old_adjacent_copper_margin_mm": 0.52,
+  "new_adjacent_copper_margin_mm": 1.67,
+  "contact_pairs": [
+    "35/36",
+    "41/42"
+  ],
+  "relief_center_x_mm": 110.24,
+  "physical_socket_fit_verified": false
+}

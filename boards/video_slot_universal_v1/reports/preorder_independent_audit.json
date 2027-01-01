@@ -1,0 +1,28 @@
+{
+  "manifest_files_verified": 92,
+  "zip_files_verified": 14,
+  "all_80_header_positions_and_power_pins_verified": true,
+  "prototype_video_pins_matching": 28,
+  "aux_and_menu_verified": true,
+  "translator_channels_checked": 33,
+  "regulator_and_decoupling_pinout_verified": true,
+  "assembly_components_verified": 10,
+  "schematic_title_revision_verified": true,
+  "minimum_track_width_mm": 0.15,
+  "minimum_via_drill_mm": 0.3,
+  "nominal_thickness_mm": 1.6,
+  "input_bypass_capacitor_present": true,
+  "fresh_fabrication_exports_match": [
+    "isevision_universal-B_Cu.gbr",
+    "isevision_universal-B_Mask.gbr",
+    "isevision_universal-B_Paste.gbr",
+    "isevision_universal-B_Silkscreen.gbr",
+    "isevision_universal-Edge_Cuts.gbr",
+    "isevision_universal-F_Cu.gbr",
+    "isevision_universal-F_Mask.gbr",
+    "isevision_universal-F_Paste.gbr",
+    "isevision_universal-F_Silkscreen.gbr",
+    "isevision_universal-NPTH.drl",
+    "isevision_universal-PTH.drl"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "added_ground_vias_mm": [
+    [
+      190,
+      50
+    ],
+    [
+      199,
+      60
+    ]
+  ],
+  "via_diameter_mm": 0.6,
+  "via_drill_mm": 0.3,
+  "original_routing_and_geometry_preserved": true,
+  "zone_clearances_unchanged": true
+}

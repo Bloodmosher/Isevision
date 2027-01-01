@@ -1,0 +1,6 @@
+signal,slot_pad,translator,input_pin,output_pin,J1_pin
+C1_N,A34,U2,5,51,21
+CDAC,15,U2,6,50,22
+C3_N,17,U2,7,48,23
+CSYNC_N,A14,U2,9,47,24
+PIXELSW_N,A30,U2,10,46,25

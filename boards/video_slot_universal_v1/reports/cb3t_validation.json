@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "U1_U2_part": "SN74CB3T16211DGGR",
+  "supplier_code": "C2653275",
+  "translator_supply": "+3V3",
+  "U3": "TLV74333PDBVR",
+  "C3": "1uF",
+  "assembly_components": 9,
+  "BOM_groups": 6,
+  "copper_zones_pads_and_placements_unchanged": true,
+  "CPL_unchanged": true
+}

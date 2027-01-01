@@ -1,0 +1,129 @@
+(
+  footprint
+  "H1_PrototypeSnapshot"
+  (version 20261031)
+  (generator "pcbnew")
+  (layer "F.Cu")
+  (descr "module 1 pin (ou trou mecanique de percage)")
+  (tags "DEV")
+  (
+    property
+    "Reference"
+    "H1"
+    (at 0 -3.048 0.0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "517d39e5-2f55-4d53-afc7-ed256893e39d")
+    (
+      effects
+      (
+        font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (
+    property
+    "Value"
+    "1pin"
+    (at 0 3 0.0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "14b227da-a600-43b4-9b8d-d2585ccb716c")
+    (
+      effects
+      (
+        font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (
+    property
+    "Datasheet"
+    ""
+    (at 0 0 0.0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "4502e22d-5b06-44ec-8a18-52c556ac9a40")
+    (
+      effects
+      (
+        font
+        (size 1.27 1.27)
+      )
+    )
+  )
+  (
+    property
+    "Description"
+    ""
+    (at 0 0 0.0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "efe9bc4d-67b8-4634-84cf-9850693a5c6a")
+    (
+      effects
+      (
+        font
+        (size 1.27 1.27)
+      )
+    )
+  )
+  (attr through_hole)
+  (duplicate_pad_numbers_are_jumpers no)
+  (
+    fp_circle
+    (center 0 0)
+    (end 0 -2.286)
+    (
+      stroke
+      (width 0.12)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.SilkS")
+    (uuid "26b698ac-03e2-42e1-b5bb-9169ae614750")
+  )
+  (
+    fp_circle
+    (center 0 0)
+    (end 2.6 0)
+    (
+      stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "218c56d9-97bf-481c-802f-f66e95d7fd8a")
+  )
+  (
+    fp_circle
+    (center 0 0)
+    (end 2 0.8)
+    (
+      stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "51df2bee-9648-48b2-818a-8e5058afb66a")
+  )
+  (
+    pad
+    "1"
+    thru_hole
+    circle
+    (at 0 0)
+    (size 4.064 4.064)
+    (drill 3.2)
+    (layers "*.Cu" "*.Mask")
+    (remove_unused_layers no)
+    (uuid "8e8ae013-2a95-4476-aa91-9f1b929102f5")
+  )
+  (embedded_fonts no)
+)

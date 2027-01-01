@@ -1,0 +1,20 @@
+{
+  "translation_mm": [
+    20,
+    0
+  ],
+  "pad1_mm": [
+    222,
+    91
+  ],
+  "pad2_mm": [
+    222,
+    93.54
+  ],
+  "pin_pitch_mm": 2.54,
+  "hole_drill_mm": 1.0,
+  "new_signal_vias": 1,
+  "other_routing_and_placements_preserved": true,
+  "approximate_body_to_courtyard_clearance_mm": 9.2,
+  "actual_assembly_fit_verified": false
+}

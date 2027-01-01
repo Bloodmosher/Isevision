@@ -1,0 +1,132 @@
+[
+  {
+    "reference": "C1",
+    "footprint_origin_mm": [
+      133.26872,
+      -108.66882
+    ],
+    "placement_center_mm": [
+      133.26872,
+      -108.66882
+    ],
+    "rotation_deg": 90.0,
+    "basis": "footprint origin / body center"
+  },
+  {
+    "reference": "C2",
+    "footprint_origin_mm": [
+      196.57074,
+      -110.42734
+    ],
+    "placement_center_mm": [
+      196.57074,
+      -110.42734
+    ],
+    "rotation_deg": 90.0,
+    "basis": "footprint origin / body center"
+  },
+  {
+    "reference": "C3",
+    "footprint_origin_mm": [
+      205.867,
+      -104.648
+    ],
+    "placement_center_mm": [
+      205.867,
+      -104.648
+    ],
+    "rotation_deg": 90.0,
+    "basis": "footprint origin / body center"
+  },
+  {
+    "reference": "J1",
+    "footprint_origin_mm": [
+      131.74,
+      -98.04
+    ],
+    "placement_center_mm": [
+      155.87,
+      -96.77000000000001
+    ],
+    "rotation_deg": 270.0,
+    "basis": "pad-array center"
+  },
+  {
+    "reference": "J2",
+    "footprint_origin_mm": [
+      180.0,
+      -32.0
+    ],
+    "placement_center_mm": [
+      155.87,
+      -33.269999999999996
+    ],
+    "rotation_deg": 90.0,
+    "basis": "pad-array center"
+  },
+  {
+    "reference": "J3",
+    "footprint_origin_mm": [
+      222.0,
+      -91.0
+    ],
+    "placement_center_mm": [
+      222.0,
+      -92.27
+    ],
+    "rotation_deg": 0.0,
+    "basis": "pad-array center"
+  },
+  {
+    "reference": "U1",
+    "footprint_origin_mm": [
+      123.4694,
+      -109.64164
+    ],
+    "placement_center_mm": [
+      123.4694,
+      -109.64164
+    ],
+    "rotation_deg": 90.0,
+    "basis": "footprint origin / body center"
+  },
+  {
+    "reference": "U2",
+    "footprint_origin_mm": [
+      186.13882,
+      -109.64164
+    ],
+    "placement_center_mm": [
+      186.13882,
+      -109.64164
+    ],
+    "rotation_deg": 90.0,
+    "basis": "footprint origin / body center"
+  },
+  {
+    "reference": "U3",
+    "footprint_origin_mm": [
+      209.0039,
+      -109.77372
+    ],
+    "placement_center_mm": [
+      209.0039,
+      -109.77372
+    ],
+    "rotation_deg": 90.0,
+    "basis": "footprint origin / body center"
+  },
+  {
+    "reference": "C4",
+    "footprint_origin_mm": [
+      208.0539,
+      -114.5
+    ],
+    "placement_center_mm": [
+      208.0539,
+      -114.5
+    ],
+    "rotation_deg": 270.0,
+    "basis": "footprint origin / body center"
+  }
+]

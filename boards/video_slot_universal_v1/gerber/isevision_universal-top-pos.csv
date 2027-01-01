@@ -1,0 +1,11 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+C1,100nF,C1_PrototypeSnapshot,133.2687,-108.6688,90.0,top
+C2,100nF,C2_PrototypeSnapshot,196.5707,-110.4273,90.0,top
+C3,1uF,C3_PrototypeSnapshot,205.8670,-104.6480,90.0,top
+J1,DE10 GPIO1 / JP7,JHeader1_PrototypeSnapshot,155.8700,-96.7700,270.0,top
+J2,DE10 GPIO0 / JP1,JHeader2_Carrier,155.8700,-33.2700,90.0,top
+J3,MENU BUTTON,JButton1_Carrier,222.0000,-92.2700,0.0,top
+U1,SN74CB3T16211DGGR,U1_PrototypeSnapshot,123.4694,-109.6416,90.0,top
+U2,SN74CB3T16211DGGR,U2_PrototypeSnapshot,186.1388,-109.6416,90.0,top
+U3,TLV74333PDBVR,U3_PrototypeSnapshot,209.0039,-109.7737,90.0,top
+C4,1uF,C3_PrototypeSnapshot,208.0539,-114.5000,270.0,top

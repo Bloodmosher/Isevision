@@ -1,0 +1,14 @@
+{
+  "body_x_before_mm": [
+    104,
+    211
+  ],
+  "body_x_after_mm": [
+    94,
+    201
+  ],
+  "shift_x_mm": -10,
+  "service_bay_width_mm": 39,
+  "all_non_Dwgs_User_content_unchanged": true,
+  "electrical_layout_unchanged": true
+}

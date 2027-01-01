@@ -1,0 +1,19 @@
+{
+  "pcb_sha256": "1db4d8959031dc2f9c4661d478f8684ceb9a0762aad3e1a97cc6e7bad2754ff7",
+  "changes": [
+    {
+      "reference": "LOGO2",
+      "layer": "F.Cu",
+      "x_before": 86.0,
+      "x_after": 81.0,
+      "y": 76.0
+    },
+    {
+      "reference": "LOGO1",
+      "layer": "F.Cu",
+      "x_before": 86.0,
+      "x_after": 81.0,
+      "y": 76.0
+    }
+  ]
+}

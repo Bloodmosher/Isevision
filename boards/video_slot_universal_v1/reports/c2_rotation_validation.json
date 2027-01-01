@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "rotation_deg": 90,
+  "translation_mm": [
+    0,
+    0.9
+  ],
+  "signal_and_ground_tracks_and_vias_preserved": true,
+  "other_components_preserved": true,
+  "BOM_unchanged": true
+}

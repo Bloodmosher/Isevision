@@ -1,0 +1,14 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"C1","100nF","C1_PrototypeSnapshot",133.268720,-108.668820,90.000000,top
+"C2","100nF","C2_PrototypeSnapshot",196.570740,-110.427340,90.000000,top
+"C3","1uF","C3_PrototypeSnapshot",205.867000,-104.648000,90.000000,top
+"C4","1uF","C3_PrototypeSnapshot",208.053900,-114.500000,-90.000000,top
+"H1","1pin","H1_PrototypeSnapshot",237.223300,-82.072480,0.000000,top
+"H2","1pin","H2_PrototypeSnapshot",237.223300,-118.028720,0.000000,top
+"H3","1pin","H1_PrototypeSnapshot",83.639180,-35.000000,0.000000,top
+"J1","DE10 GPIO1 / JP7","JHeader1_PrototypeSnapshot",131.740000,-98.040000,-90.000000,top
+"J2","DE10 GPIO0 / JP1","JHeader2_Carrier",180.000000,-32.000000,90.000000,top
+"J3","MENU BUTTON","JButton1_Carrier",222.000000,-91.000000,0.000000,top
+"U1","SN74CB3T16211DGGR","U1_PrototypeSnapshot",123.469400,-109.641640,90.000000,top
+"U2","SN74CB3T16211DGGR","U2_PrototypeSnapshot",186.138820,-109.641640,90.000000,top
+"U3","TLV74333PDBVR","U3_PrototypeSnapshot",209.003900,-109.773720,90.000000,top

@@ -1,0 +1,741 @@
+{
+  "result": "PASS",
+  "physical_model": "DE10 opposite GPIO0/GPIO1 orientations from user-supplied Terasic diagram",
+  "all_80_mating_positions_checked": true,
+  "power_pins_unconnected": true,
+  "ground_pins_match_module": true,
+  "old_J2_power_short_detected": true,
+  "J1_unchanged": true,
+  "all_other_components_unchanged": true,
+  "all_non_menu_copper_preserved": 605,
+  "outline_unchanged": true,
+  "hole_positions_unchanged": true,
+  "menu": {
+    "carrier": "J2.9",
+    "module": "GPIO0 physical 10",
+    "gpio": "GPIO_0[9]",
+    "fpga": "PIN_AH3"
+  },
+  "header_pin_map": [
+    {
+      "header": "J1",
+      "carrier_pad": 1,
+      "de10_physical_pin": 2,
+      "gpio": "GPIO_1[1]",
+      "net": "/TFP_B2",
+      "x_mm": 141.74,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 2,
+      "de10_physical_pin": 1,
+      "gpio": "GPIO_1[0]",
+      "net": "/TFP_B3",
+      "x_mm": 141.74,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 3,
+      "de10_physical_pin": 4,
+      "gpio": "GPIO_1[3]",
+      "net": "/TFP_B0",
+      "x_mm": 144.28,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 4,
+      "de10_physical_pin": 3,
+      "gpio": "GPIO_1[2]",
+      "net": "/TFP_B1",
+      "x_mm": 144.28,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 5,
+      "de10_physical_pin": 6,
+      "gpio": "GPIO_1[5]",
+      "net": "/TFP_G2",
+      "x_mm": 146.82,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 6,
+      "de10_physical_pin": 5,
+      "gpio": "GPIO_1[4]",
+      "net": "/TFP_G3",
+      "x_mm": 146.82,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 7,
+      "de10_physical_pin": 8,
+      "gpio": "GPIO_1[7]",
+      "net": "/TFP_G1",
+      "x_mm": 149.36,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 8,
+      "de10_physical_pin": 7,
+      "gpio": "GPIO_1[6]",
+      "net": "/TFP_G0",
+      "x_mm": 149.36,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 9,
+      "de10_physical_pin": 10,
+      "gpio": "GPIO_1[9]",
+      "net": "/TFP_R3",
+      "x_mm": 151.9,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 10,
+      "de10_physical_pin": 9,
+      "gpio": "GPIO_1[8]",
+      "net": "/TFP_R2",
+      "x_mm": 151.9,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 11,
+      "de10_physical_pin": 12,
+      "gpio": "GND",
+      "net": "GND",
+      "x_mm": 154.44,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 12,
+      "de10_physical_pin": 11,
+      "gpio": "5V",
+      "net": "unconnected-(J1-Pin_12-Pad12)",
+      "x_mm": 154.44,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 13,
+      "de10_physical_pin": 14,
+      "gpio": "GPIO_1[11]",
+      "net": "/TFP_B5",
+      "x_mm": 156.98,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 14,
+      "de10_physical_pin": 13,
+      "gpio": "GPIO_1[10]",
+      "net": "/TFP_B6",
+      "x_mm": 156.98,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 15,
+      "de10_physical_pin": 16,
+      "gpio": "GPIO_1[13]",
+      "net": "/TFP_G5",
+      "x_mm": 159.52,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 16,
+      "de10_physical_pin": 15,
+      "gpio": "GPIO_1[12]",
+      "net": "/TFP_G6",
+      "x_mm": 159.52,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 17,
+      "de10_physical_pin": 18,
+      "gpio": "GPIO_1[15]",
+      "net": "/TFP_R6",
+      "x_mm": 162.06,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 18,
+      "de10_physical_pin": 17,
+      "gpio": "GPIO_1[14]",
+      "net": "/TFP_G4",
+      "x_mm": 162.06,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 19,
+      "de10_physical_pin": 20,
+      "gpio": "GPIO_1[17]",
+      "net": "/TFP_R4",
+      "x_mm": 164.6,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 20,
+      "de10_physical_pin": 19,
+      "gpio": "GPIO_1[16]",
+      "net": "/TFP_R5",
+      "x_mm": 164.6,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 21,
+      "de10_physical_pin": 22,
+      "gpio": "GPIO_1[19]",
+      "net": "/AUX_C1_N",
+      "x_mm": 167.14,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 22,
+      "de10_physical_pin": 21,
+      "gpio": "GPIO_1[18]",
+      "net": "/AUX_CDAC",
+      "x_mm": 167.14,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 23,
+      "de10_physical_pin": 24,
+      "gpio": "GPIO_1[21]",
+      "net": "/AUX_C3_N",
+      "x_mm": 169.68,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 24,
+      "de10_physical_pin": 23,
+      "gpio": "GPIO_1[20]",
+      "net": "/AUX_CSYNC_N",
+      "x_mm": 169.68,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 25,
+      "de10_physical_pin": 26,
+      "gpio": "GPIO_1[23]",
+      "net": "/AUX_PIXELSW_N",
+      "x_mm": 172.22,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 26,
+      "de10_physical_pin": 25,
+      "gpio": "GPIO_1[22]",
+      "net": "/TFP_BLANK",
+      "x_mm": 172.22,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 27,
+      "de10_physical_pin": 28,
+      "gpio": "GPIO_1[25]",
+      "net": "unconnected-(J1-Pin_27-Pad27)",
+      "x_mm": 174.76,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 28,
+      "de10_physical_pin": 27,
+      "gpio": "GPIO_1[24]",
+      "net": "/TFP__VSYNC",
+      "x_mm": 174.76,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 29,
+      "de10_physical_pin": 30,
+      "gpio": "GND",
+      "net": "GND",
+      "x_mm": 177.3,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 30,
+      "de10_physical_pin": 29,
+      "gpio": "3V3",
+      "net": "unconnected-(J1-Pin_30-Pad30)",
+      "x_mm": 177.3,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 31,
+      "de10_physical_pin": 32,
+      "gpio": "GPIO_1[27]",
+      "net": "unconnected-(J1-Pin_31-Pad31)",
+      "x_mm": 179.84,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 32,
+      "de10_physical_pin": 31,
+      "gpio": "GPIO_1[26]",
+      "net": "/TFP__HSYNC",
+      "x_mm": 179.84,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 33,
+      "de10_physical_pin": 34,
+      "gpio": "GPIO_1[29]",
+      "net": "unconnected-(J1-Pin_33-Pad33)",
+      "x_mm": 182.38,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 34,
+      "de10_physical_pin": 33,
+      "gpio": "GPIO_1[28]",
+      "net": "/TFP_R7",
+      "x_mm": 182.38,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 35,
+      "de10_physical_pin": 36,
+      "gpio": "GPIO_1[31]",
+      "net": "/TFP_G7",
+      "x_mm": 184.92,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 36,
+      "de10_physical_pin": 35,
+      "gpio": "GPIO_1[30]",
+      "net": "/TFP_B7",
+      "x_mm": 184.92,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 37,
+      "de10_physical_pin": 38,
+      "gpio": "GPIO_1[33]",
+      "net": "/TFP_B4",
+      "x_mm": 187.46,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 38,
+      "de10_physical_pin": 37,
+      "gpio": "GPIO_1[32]",
+      "net": "/TFP_CLK",
+      "x_mm": 187.46,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 39,
+      "de10_physical_pin": 40,
+      "gpio": "GPIO_1[35]",
+      "net": "/TFP_R0",
+      "x_mm": 190.0,
+      "y_mm": 100.04
+    },
+    {
+      "header": "J1",
+      "carrier_pad": 40,
+      "de10_physical_pin": 39,
+      "gpio": "GPIO_1[34]",
+      "net": "/TFP_R1",
+      "x_mm": 190.0,
+      "y_mm": 97.5
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 1,
+      "de10_physical_pin": 2,
+      "gpio": "GPIO_0[1]",
+      "net": "unconnected-(J2-Pin_1-Pad1)",
+      "x_mm": 190.0,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 2,
+      "de10_physical_pin": 1,
+      "gpio": "GPIO_0[0]",
+      "net": "unconnected-(J2-Pin_2-Pad2)",
+      "x_mm": 190.0,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 3,
+      "de10_physical_pin": 4,
+      "gpio": "GPIO_0[3]",
+      "net": "unconnected-(J2-Pin_3-Pad3)",
+      "x_mm": 187.46,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 4,
+      "de10_physical_pin": 3,
+      "gpio": "GPIO_0[2]",
+      "net": "unconnected-(J2-Pin_4-Pad4)",
+      "x_mm": 187.46,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 5,
+      "de10_physical_pin": 6,
+      "gpio": "GPIO_0[5]",
+      "net": "unconnected-(J2-Pin_5-Pad5)",
+      "x_mm": 184.92,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 6,
+      "de10_physical_pin": 5,
+      "gpio": "GPIO_0[4]",
+      "net": "unconnected-(J2-Pin_6-Pad6)",
+      "x_mm": 184.92,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 7,
+      "de10_physical_pin": 8,
+      "gpio": "GPIO_0[7]",
+      "net": "unconnected-(J2-Pin_7-Pad7)",
+      "x_mm": 182.38,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 8,
+      "de10_physical_pin": 7,
+      "gpio": "GPIO_0[6]",
+      "net": "unconnected-(J2-Pin_8-Pad8)",
+      "x_mm": 182.38,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 9,
+      "de10_physical_pin": 10,
+      "gpio": "GPIO_0[9]",
+      "net": "MENU_BUTTON_N",
+      "x_mm": 179.84,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 10,
+      "de10_physical_pin": 9,
+      "gpio": "GPIO_0[8]",
+      "net": "unconnected-(J2-Pin_10-Pad10)",
+      "x_mm": 179.84,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 11,
+      "de10_physical_pin": 12,
+      "gpio": "GND",
+      "net": "GND",
+      "x_mm": 177.3,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 12,
+      "de10_physical_pin": 11,
+      "gpio": "5V",
+      "net": "unconnected-(J2-Pin_12-Pad12)",
+      "x_mm": 177.3,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 13,
+      "de10_physical_pin": 14,
+      "gpio": "GPIO_0[11]",
+      "net": "unconnected-(J2-Pin_13-Pad13)",
+      "x_mm": 174.76,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 14,
+      "de10_physical_pin": 13,
+      "gpio": "GPIO_0[10]",
+      "net": "unconnected-(J2-Pin_14-Pad14)",
+      "x_mm": 174.76,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 15,
+      "de10_physical_pin": 16,
+      "gpio": "GPIO_0[13]",
+      "net": "unconnected-(J2-Pin_15-Pad15)",
+      "x_mm": 172.22,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 16,
+      "de10_physical_pin": 15,
+      "gpio": "GPIO_0[12]",
+      "net": "unconnected-(J2-Pin_16-Pad16)",
+      "x_mm": 172.22,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 17,
+      "de10_physical_pin": 18,
+      "gpio": "GPIO_0[15]",
+      "net": "unconnected-(J2-Pin_17-Pad17)",
+      "x_mm": 169.68,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 18,
+      "de10_physical_pin": 17,
+      "gpio": "GPIO_0[14]",
+      "net": "unconnected-(J2-Pin_18-Pad18)",
+      "x_mm": 169.68,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 19,
+      "de10_physical_pin": 20,
+      "gpio": "GPIO_0[17]",
+      "net": "unconnected-(J2-Pin_19-Pad19)",
+      "x_mm": 167.14,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 20,
+      "de10_physical_pin": 19,
+      "gpio": "GPIO_0[16]",
+      "net": "unconnected-(J2-Pin_20-Pad20)",
+      "x_mm": 167.14,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 21,
+      "de10_physical_pin": 22,
+      "gpio": "GPIO_0[19]",
+      "net": "unconnected-(J2-Pin_21-Pad21)",
+      "x_mm": 164.6,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 22,
+      "de10_physical_pin": 21,
+      "gpio": "GPIO_0[18]",
+      "net": "unconnected-(J2-Pin_22-Pad22)",
+      "x_mm": 164.6,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 23,
+      "de10_physical_pin": 24,
+      "gpio": "GPIO_0[21]",
+      "net": "unconnected-(J2-Pin_23-Pad23)",
+      "x_mm": 162.06,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 24,
+      "de10_physical_pin": 23,
+      "gpio": "GPIO_0[20]",
+      "net": "unconnected-(J2-Pin_24-Pad24)",
+      "x_mm": 162.06,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 25,
+      "de10_physical_pin": 26,
+      "gpio": "GPIO_0[23]",
+      "net": "unconnected-(J2-Pin_25-Pad25)",
+      "x_mm": 159.52,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 26,
+      "de10_physical_pin": 25,
+      "gpio": "GPIO_0[22]",
+      "net": "unconnected-(J2-Pin_26-Pad26)",
+      "x_mm": 159.52,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 27,
+      "de10_physical_pin": 28,
+      "gpio": "GPIO_0[25]",
+      "net": "unconnected-(J2-Pin_27-Pad27)",
+      "x_mm": 156.98,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 28,
+      "de10_physical_pin": 27,
+      "gpio": "GPIO_0[24]",
+      "net": "unconnected-(J2-Pin_28-Pad28)",
+      "x_mm": 156.98,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 29,
+      "de10_physical_pin": 30,
+      "gpio": "GND",
+      "net": "GND",
+      "x_mm": 154.44,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 30,
+      "de10_physical_pin": 29,
+      "gpio": "3V3",
+      "net": "unconnected-(J2-Pin_30-Pad30)",
+      "x_mm": 154.44,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 31,
+      "de10_physical_pin": 32,
+      "gpio": "GPIO_0[27]",
+      "net": "unconnected-(J2-Pin_31-Pad31)",
+      "x_mm": 151.9,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 32,
+      "de10_physical_pin": 31,
+      "gpio": "GPIO_0[26]",
+      "net": "unconnected-(J2-Pin_32-Pad32)",
+      "x_mm": 151.9,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 33,
+      "de10_physical_pin": 34,
+      "gpio": "GPIO_0[29]",
+      "net": "unconnected-(J2-Pin_33-Pad33)",
+      "x_mm": 149.36,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 34,
+      "de10_physical_pin": 33,
+      "gpio": "GPIO_0[28]",
+      "net": "unconnected-(J2-Pin_34-Pad34)",
+      "x_mm": 149.36,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 35,
+      "de10_physical_pin": 36,
+      "gpio": "GPIO_0[31]",
+      "net": "unconnected-(J2-Pin_35-Pad35)",
+      "x_mm": 146.82,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 36,
+      "de10_physical_pin": 35,
+      "gpio": "GPIO_0[30]",
+      "net": "unconnected-(J2-Pin_36-Pad36)",
+      "x_mm": 146.82,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 37,
+      "de10_physical_pin": 38,
+      "gpio": "GPIO_0[33]",
+      "net": "unconnected-(J2-Pin_37-Pad37)",
+      "x_mm": 144.28,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 38,
+      "de10_physical_pin": 37,
+      "gpio": "GPIO_0[32]",
+      "net": "unconnected-(J2-Pin_38-Pad38)",
+      "x_mm": 144.28,
+      "y_mm": 36.54
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 39,
+      "de10_physical_pin": 40,
+      "gpio": "GPIO_0[35]",
+      "net": "unconnected-(J2-Pin_39-Pad39)",
+      "x_mm": 141.74,
+      "y_mm": 34.0
+    },
+    {
+      "header": "J2",
+      "carrier_pad": 40,
+      "de10_physical_pin": 39,
+      "gpio": "GPIO_0[34]",
+      "net": "unconnected-(J2-Pin_40-Pad40)",
+      "x_mm": 141.74,
+      "y_mm": 36.54
+    }
+  ]
+}

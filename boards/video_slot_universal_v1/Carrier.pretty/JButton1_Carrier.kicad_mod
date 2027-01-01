@@ -1,0 +1,274 @@
+(
+  footprint
+  "JButton1_Carrier"
+  (layer "F.Cu")
+  (
+    property
+    "Reference"
+    "JButton1"
+    (at 4.385 -2.27 0)
+    (layer "F.SilkS")
+    (hide yes)
+    (uuid "87180d5c-72ca-4efb-978e-d18c71fe6400")
+    (
+      effects
+      (
+        font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (
+    property
+    "Value"
+    "MENU BUTTON"
+    (at 4.385 4.81 0)
+    (layer "F.Fab")
+    (uuid "3242a640-f1e7-461e-871a-607c4f70ab7b")
+    (
+      effects
+      (
+        font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (
+    property
+    "Datasheet"
+    ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "9b4ecbe3-0634-41ee-a43d-a99f3bb82cda")
+    (
+      effects
+      (
+        font
+        (size 1.27 1.27)
+      )
+    )
+  )
+  (
+    property
+    "Description"
+    ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "6712c4d2-5427-4060-8689-8d5491e44cb6")
+    (
+      effects
+      (
+        font
+        (size 1.27 1.27)
+      )
+    )
+  )
+  (attr through_hole)
+  (duplicate_pad_numbers_are_jumpers no)
+  (
+    pad
+    "1"
+    thru_hole
+    rect
+    (at 0 0)
+    (size 1.7 1.7)
+    (drill 1.1)
+    (layers "*.Cu" "*.Mask")
+    (remove_unused_layers no)
+  )
+  (
+    pad
+    "2"
+    thru_hole
+    oval
+    (at 0 2.54)
+    (size 1.7 1.7)
+    (drill 1.1)
+    (layers "*.Cu" "*.Mask")
+    (remove_unused_layers no)
+  )
+  (embedded_fonts no)
+  (descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
+  (tags "Through hole pin header THT 1x02 2.54mm single row")
+  (
+    fp_line
+    (start -1.38 -1.38)
+    (end 0 -1.38)
+    (
+      stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "376a1065-378e-417e-ae7b-c9ee65da2975")
+  )
+  (
+    fp_line
+    (start -1.38 0)
+    (end -1.38 -1.38)
+    (
+      stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "56482f19-6e53-4c60-ad27-ad2d259bb05a")
+  )
+  (
+    fp_line
+    (start -1.38 1.27)
+    (end -1.38 3.92)
+    (
+      stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "7ec8a65b-196c-4d4a-a102-49681a5fbe61")
+  )
+  (
+    fp_line
+    (start -1.38 1.27)
+    (end 1.38 1.27)
+    (
+      stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "fd552834-46b5-4e64-a80d-6df3d9c313de")
+  )
+  (
+    fp_line
+    (start -1.38 3.92)
+    (end 1.38 3.92)
+    (
+      stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "6ddf3438-bf4d-4aa1-bed1-6094b4b959bf")
+  )
+  (
+    fp_line
+    (start 1.38 1.27)
+    (end 1.38 3.92)
+    (
+      stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "516cf35d-2067-4768-a266-17158d29910c")
+  )
+  (
+    fp_rect
+    (start -1.77 -1.77)
+    (end 1.77 4.32)
+    (
+      stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "ffb93123-a433-4abe-8450-d4381241b5fb")
+  )
+  (
+    fp_line
+    (start -1.27 -0.635)
+    (end -0.635 -1.27)
+    (
+      stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "21082b6d-c278-4d7b-a722-91afc75e2e95")
+  )
+  (
+    fp_line
+    (start -1.27 3.81)
+    (end -1.27 -0.635)
+    (
+      stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "39fbd7ef-4ceb-4eab-b50c-705eb7296da9")
+  )
+  (
+    fp_line
+    (start -0.635 -1.27)
+    (end 1.27 -1.27)
+    (
+      stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "44f14f91-f47e-419b-9829-aaea9177fa55")
+  )
+  (
+    fp_line
+    (start 1.27 -1.27)
+    (end 1.27 3.81)
+    (
+      stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "c8ccafa2-ef1e-4174-9a92-2db3b98f21a1")
+  )
+  (
+    fp_line
+    (start 1.27 3.81)
+    (end -1.27 3.81)
+    (
+      stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "0edb3014-4cf9-434e-b738-ad966122a2c7")
+  )
+  (
+    fp_text
+    user
+    "${REFERENCE}"
+    (at 0 1.27 90)
+    (layer "F.Fab")
+    (
+      effects
+      (
+        font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+    (uuid "4b0cc73b-35ab-4b80-a791-684b71c06794")
+  )
+  (
+    model
+    "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
+    (
+      offset
+      (xyz 0 0 0)
+    )
+    (
+      scale
+      (xyz 1 1 1)
+    )
+    (
+      rotate
+      (xyz 0 0 0)
+    )
+  )
+)

@@ -1,0 +1,15 @@
+{
+  "C4_part": "CL21B105KBFNFNE / C318709",
+  "value": "1uF",
+  "package": "0805",
+  "position_mm": [
+    208.0539,
+    114.5
+  ],
+  "rotation_deg": 270,
+  "input_trace_length_mm": 2.42628,
+  "all_existing_footprints_and_routes_preserved": true,
+  "assembly_components": 10,
+  "DRC_clean": true,
+  "ERC_clean": true
+}

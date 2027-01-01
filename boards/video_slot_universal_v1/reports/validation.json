@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "header_translation_mm": [
+    -10,
+    0
+  ],
+  "all_80_pad_positions_and_nets_checked": true,
+  "header_rotations_and_spacing_preserved": true,
+  "other_footprints_and_outline_preserved": true,
+  "input_and_power_copper_preserved": true,
+  "schematic_and_BOM_unchanged": true
+}

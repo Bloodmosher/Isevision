@@ -1,0 +1,45 @@
+# Isevision board projects: keep native CAD, libraries, models and release files.
+# Copyright (c) 2027 Isevision project
+# SPDX-License-Identifier: MIT
+
+# KiCad local preferences, locks, autosaves and automatic backups
+*.kicad_prl
+*.lck
+~*.lck
+~*.kicad_*
+_autosave-*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*.pro-bak
+*.bak
+*-backups/
+
+# Local history and pre-change snapshots (not active design sources)
+.history/
+**/reference/before_*
+**/reference/*_backup_*.zip
+
+# Generated build and temporary autorouter working directories
+build/
+tmp/
+temp/
+routing/
+*.log
+*.tmp
+
+# Python caches and local virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Deliberately retained: Carrier.pretty/, 3dmodels/, scripts/, reports/,
+# ordering/, gerber/, BOM/CPL files, release ZIPs and licensing notices.
+# Reference-only projects are not excluded; retain their upstream licenses.
