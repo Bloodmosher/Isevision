@@ -1,0 +1,12 @@
+# Copyright (c) 2027 Isevision project
+# SPDX-License-Identifier: MIT
+/build/
+/db/
+/incremental_db/
+/output_files/
+*.qws
+*.bak
+__pycache__/
+
+# Local historical records; never include in repository commits.
+/archive/

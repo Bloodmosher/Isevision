@@ -1,0 +1,6 @@
+# Copyright (c) 2027 Isevision project
+# SPDX-License-Identifier: MIT
+# Author and contributors: Bloodmosher
+# See LICENSE, AUTHORS.md and CONTRIBUTORS.md in the project root.
+
+PROJECT_REVISION = "isevision"

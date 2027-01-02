@@ -1,0 +1,15 @@
+# Copyright (c) 2027 Isevision project
+# SPDX-License-Identifier: MIT
+# Author and contributors: Bloodmosher
+# See LICENSE, AUTHORS.md and CONTRIBUTORS.md in the project root.
+
+# Compiler/fitter baseline copied from the original HDMI_TX project.
+set_global_assignment -name ALLOW_REGISTER_DUPLICATION OFF
+set_global_assignment -name OPTIMIZATION_TECHNIQUE SPEED
+set_global_assignment -name PLACEMENT_EFFORT_MULTIPLIER 1.7
+set_global_assignment -name OPTIMIZE_TIMING OFF
+set_global_assignment -name FINAL_PLACEMENT_OPTIMIZATION ALWAYS
+set_global_assignment -name FITTER_EFFORT "STANDARD FIT"
+set_global_assignment -name ROUTER_LCELL_INSERTION_AND_LOGIC_DUPLICATION OFF
+set_global_assignment -name ALM_REGISTER_PACKING_EFFORT LOW
+set_global_assignment -name ADVANCED_PHYSICAL_OPTIMIZATION OFF

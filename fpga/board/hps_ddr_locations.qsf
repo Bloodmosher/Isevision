@@ -1,0 +1,80 @@
+# Copyright (c) 2027 Isevision project
+# SPDX-License-Identifier: MIT
+# Author and contributors: Bloodmosher
+# See LICENSE, AUTHORS.md and CONTRIBUTORS.md in the project root.
+
+# DE10-Nano User Manual, 2018-02-01, Table 3-18 (pages 39-41).
+# https://www.mouser.com/datasheet/2/598/DE10_Nano_User_manual_a_b-1108056.pdf
+# All 72 locations independently checked against the completed fitter report.
+set_location_assignment PIN_C28 -to {HPS_DDR3_ADDR[0]}
+set_location_assignment PIN_B28 -to {HPS_DDR3_ADDR[1]}
+set_location_assignment PIN_A24 -to {HPS_DDR3_ADDR[10]}
+set_location_assignment PIN_B24 -to {HPS_DDR3_ADDR[11]}
+set_location_assignment PIN_D24 -to {HPS_DDR3_ADDR[12]}
+set_location_assignment PIN_C24 -to {HPS_DDR3_ADDR[13]}
+set_location_assignment PIN_G23 -to {HPS_DDR3_ADDR[14]}
+set_location_assignment PIN_E26 -to {HPS_DDR3_ADDR[2]}
+set_location_assignment PIN_D26 -to {HPS_DDR3_ADDR[3]}
+set_location_assignment PIN_J21 -to {HPS_DDR3_ADDR[4]}
+set_location_assignment PIN_J20 -to {HPS_DDR3_ADDR[5]}
+set_location_assignment PIN_C26 -to {HPS_DDR3_ADDR[6]}
+set_location_assignment PIN_B26 -to {HPS_DDR3_ADDR[7]}
+set_location_assignment PIN_F26 -to {HPS_DDR3_ADDR[8]}
+set_location_assignment PIN_F25 -to {HPS_DDR3_ADDR[9]}
+set_location_assignment PIN_A27 -to {HPS_DDR3_BA[0]}
+set_location_assignment PIN_H25 -to {HPS_DDR3_BA[1]}
+set_location_assignment PIN_G25 -to {HPS_DDR3_BA[2]}
+set_location_assignment PIN_A26 -to {HPS_DDR3_CAS_N}
+set_location_assignment PIN_N20 -to {HPS_DDR3_CK_N}
+set_location_assignment PIN_N21 -to {HPS_DDR3_CK_P}
+set_location_assignment PIN_L28 -to {HPS_DDR3_CKE}
+set_location_assignment PIN_L21 -to {HPS_DDR3_CS_N}
+set_location_assignment PIN_G28 -to {HPS_DDR3_DM[0]}
+set_location_assignment PIN_P28 -to {HPS_DDR3_DM[1]}
+set_location_assignment PIN_W28 -to {HPS_DDR3_DM[2]}
+set_location_assignment PIN_AB28 -to {HPS_DDR3_DM[3]}
+set_location_assignment PIN_J25 -to {HPS_DDR3_DQ[0]}
+set_location_assignment PIN_J24 -to {HPS_DDR3_DQ[1]}
+set_location_assignment PIN_J27 -to {HPS_DDR3_DQ[10]}
+set_location_assignment PIN_J28 -to {HPS_DDR3_DQ[11]}
+set_location_assignment PIN_M27 -to {HPS_DDR3_DQ[12]}
+set_location_assignment PIN_M26 -to {HPS_DDR3_DQ[13]}
+set_location_assignment PIN_M28 -to {HPS_DDR3_DQ[14]}
+set_location_assignment PIN_N28 -to {HPS_DDR3_DQ[15]}
+set_location_assignment PIN_N24 -to {HPS_DDR3_DQ[16]}
+set_location_assignment PIN_N25 -to {HPS_DDR3_DQ[17]}
+set_location_assignment PIN_T28 -to {HPS_DDR3_DQ[18]}
+set_location_assignment PIN_U28 -to {HPS_DDR3_DQ[19]}
+set_location_assignment PIN_E28 -to {HPS_DDR3_DQ[2]}
+set_location_assignment PIN_N26 -to {HPS_DDR3_DQ[20]}
+set_location_assignment PIN_N27 -to {HPS_DDR3_DQ[21]}
+set_location_assignment PIN_R27 -to {HPS_DDR3_DQ[22]}
+set_location_assignment PIN_V27 -to {HPS_DDR3_DQ[23]}
+set_location_assignment PIN_R26 -to {HPS_DDR3_DQ[24]}
+set_location_assignment PIN_R25 -to {HPS_DDR3_DQ[25]}
+set_location_assignment PIN_AA28 -to {HPS_DDR3_DQ[26]}
+set_location_assignment PIN_W26 -to {HPS_DDR3_DQ[27]}
+set_location_assignment PIN_R24 -to {HPS_DDR3_DQ[28]}
+set_location_assignment PIN_T24 -to {HPS_DDR3_DQ[29]}
+set_location_assignment PIN_D27 -to {HPS_DDR3_DQ[3]}
+set_location_assignment PIN_Y27 -to {HPS_DDR3_DQ[30]}
+set_location_assignment PIN_AA27 -to {HPS_DDR3_DQ[31]}
+set_location_assignment PIN_J26 -to {HPS_DDR3_DQ[4]}
+set_location_assignment PIN_K26 -to {HPS_DDR3_DQ[5]}
+set_location_assignment PIN_G27 -to {HPS_DDR3_DQ[6]}
+set_location_assignment PIN_F28 -to {HPS_DDR3_DQ[7]}
+set_location_assignment PIN_K25 -to {HPS_DDR3_DQ[8]}
+set_location_assignment PIN_L25 -to {HPS_DDR3_DQ[9]}
+set_location_assignment PIN_R16 -to {HPS_DDR3_DQS_N[0]}
+set_location_assignment PIN_R18 -to {HPS_DDR3_DQS_N[1]}
+set_location_assignment PIN_T18 -to {HPS_DDR3_DQS_N[2]}
+set_location_assignment PIN_T20 -to {HPS_DDR3_DQS_N[3]}
+set_location_assignment PIN_R17 -to {HPS_DDR3_DQS_P[0]}
+set_location_assignment PIN_R19 -to {HPS_DDR3_DQS_P[1]}
+set_location_assignment PIN_T19 -to {HPS_DDR3_DQS_P[2]}
+set_location_assignment PIN_U19 -to {HPS_DDR3_DQS_P[3]}
+set_location_assignment PIN_D28 -to {HPS_DDR3_ODT}
+set_location_assignment PIN_A25 -to {HPS_DDR3_RAS_N}
+set_location_assignment PIN_V28 -to {HPS_DDR3_RESET_N}
+set_location_assignment PIN_D25 -to {HPS_DDR3_RZQ}
+set_location_assignment PIN_E25 -to {HPS_DDR3_WE_N}
